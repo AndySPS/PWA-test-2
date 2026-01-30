@@ -1,0 +1,17 @@
+
+{
+  "short_name": "M3App",
+  "name": "Material 3 Android Foundation",
+  "icons": [
+    {
+      "src": "/icons/README.md",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#6750A4",
+  "background_color": "#FEF7FF"
+}
